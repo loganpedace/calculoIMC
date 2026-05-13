@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Cabeçalho -->
+<body>
+    <header>
+        <h1>Cálculo de IMC</h1>
+        <p>Vamos calcular o índice de massa corporal?</p>
+    </header>
+
+
+    <!-- Preenchimento dos valores -->
+    <label for="peso">Digite o Peso(kg)</label>
+    <input type="number" id="peso">
+
+    <label for="altura">Digite a altura(m)</label>
+    <input type="number" id="altura">
+
+    <p>o IMC é: <span id="resultado"></span></p>
+    <p id="classificacao-imc"></p>
+    <button onclick="calcularImc()">Calcular</button>
+
+   
+    <!--Tabela do IMC de consulta -->
+    <h2>Tabela IMC para consulta</h2>
+    <table>
+        <!--Colunas e linhas da tabela com as informações -->
+        <thead>
+            <tr>
+                <th>Tabela IMC</th>
+                <th>Classificação</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Menor que 18.5</td>
+                <td>Abaixo do peso</td>
+            </tr>
+            <tr>
+                <td>Entre 18.5 a 24.9</td>
+                <td>Peso normal</td>
+            </tr>
+            <tr>
+                <td>Entre 25 a 29.9</td>
+                <td>Sobrepeso</td>
+            </tr>
+            <tr>
+                <td>Entre 30 a 34.9</td>
+                <td>Obesidade de grau I</td>
+            </tr>
+            <tr>
+                <td>Entre 35 a 39.9</td>
+                <td>Obesidade de grau II</td>
+            </tr>
+            <tr>
+                <td>Maior que 40</td>
+                <td>Obesidade Mórbida</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
